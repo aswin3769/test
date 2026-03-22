@@ -1,0 +1,1083 @@
+2025-12-23 12:41:51,199 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-12-23 12:41:51,199 - INFO -  * Running on http://192.168.1.36:5000/ (Press CTRL+C to quit)
+2025-12-23 12:42:32,522 - INFO - 127.0.0.1 - - [23/Dec/2025 12:42:32] "GET /upload HTTP/1.1" 200 -
+2025-12-23 12:42:32,669 - INFO - 127.0.0.1 - - [23/Dec/2025 12:42:32] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 12:42:32,670 - INFO - 127.0.0.1 - - [23/Dec/2025 12:42:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 12:42:37,764 - INFO - 127.0.0.1 - - [23/Dec/2025 12:42:37] "GET /files HTTP/1.1" 200 -
+2025-12-23 12:42:37,797 - INFO - 127.0.0.1 - - [23/Dec/2025 12:42:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 12:42:37,800 - INFO - 127.0.0.1 - - [23/Dec/2025 12:42:37] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 12:42:40,133 - INFO - 127.0.0.1 - - [23/Dec/2025 12:42:40] "GET /upload HTTP/1.1" 200 -
+2025-12-23 12:42:40,164 - INFO - 127.0.0.1 - - [23/Dec/2025 12:42:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 12:42:40,167 - INFO - 127.0.0.1 - - [23/Dec/2025 12:42:40] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 12:44:18,804 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:18] "GET /files HTTP/1.1" 200 -
+2025-12-23 12:44:18,837 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 12:44:18,842 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:18] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 12:44:20,533 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:20] "GET /upload HTTP/1.1" 200 -
+2025-12-23 12:44:20,562 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 12:44:20,567 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:20] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 12:44:29,524 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:29] "GET /register HTTP/1.1" 200 -
+2025-12-23 12:44:29,555 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 12:44:29,562 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:29] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 12:44:32,367 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:32] "GET /login HTTP/1.1" 200 -
+2025-12-23 12:44:32,392 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 12:44:32,405 - INFO - 127.0.0.1 - - [23/Dec/2025 12:44:32] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 12:50:19,997 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-12-23 12:50:19,998 - INFO -  * Running on http://192.168.1.36:5000/ (Press CTRL+C to quit)
+2025-12-23 12:51:05,338 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-12-23 12:51:05,338 - INFO -  * Running on http://192.168.1.36:5000/ (Press CTRL+C to quit)
+2025-12-23 12:52:16,146 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-12-23 12:52:16,146 - INFO -  * Running on http://192.168.1.36:5000/ (Press CTRL+C to quit)
+2025-12-23 12:52:35,364 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:52:35,515 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:52:35,520 - INFO - 127.0.0.1 - - [23/Dec/2025 12:52:35] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:52:35,867 - INFO - 127.0.0.1 - - [23/Dec/2025 12:52:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-23 12:52:37,963 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:52:37,963 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:52:37,964 - INFO - 127.0.0.1 - - [23/Dec/2025 12:52:37] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:52:52,778 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:52:52,780 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:52:52,780 - INFO - 127.0.0.1 - - [23/Dec/2025 12:52:52] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:53:03,201 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:53:03,201 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:53:03,202 - INFO - 127.0.0.1 - - [23/Dec/2025 12:53:03] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:53:04,010 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:53:04,010 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:53:04,010 - INFO - 127.0.0.1 - - [23/Dec/2025 12:53:04] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:53:04,140 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:53:04,140 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:53:04,141 - INFO - 127.0.0.1 - - [23/Dec/2025 12:53:04] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:53:04,272 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:53:04,272 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:53:04,273 - INFO - 127.0.0.1 - - [23/Dec/2025 12:53:04] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:53:04,500 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:53:04,500 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:53:04,501 - INFO - 127.0.0.1 - - [23/Dec/2025 12:53:04] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:53:40,292 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-12-23 12:53:40,292 - INFO -  * Running on http://192.168.1.36:5000/ (Press CTRL+C to quit)
+2025-12-23 12:55:11,120 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:55:11,125 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:55:11,131 - INFO - 127.0.0.1 - - [23/Dec/2025 12:55:11] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:55:11,359 - INFO - 127.0.0.1 - - [23/Dec/2025 12:55:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-23 12:55:12,997 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:55:12,997 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:55:12,998 - INFO - 127.0.0.1 - - [23/Dec/2025 12:55:12] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:55:13,838 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 2070, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1515, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1513, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 1499, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**req.view_args)
+  File "C:\Vscode\python\Python-file-upload-server-main\app.py", line 69, in home
+    return render_template('index.html')
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 148, in render_template
+    ctx.app.jinja_env.get_or_select_template(template_name_or_list),
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 59, in get_source
+    return self._get_source_fast(environment, template)
+  File "C:\Users\ASWIN\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\templating.py", line 95, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2025-12-23 12:55:13,838 - ERROR - 500 Error: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-12-23 12:55:13,839 - INFO - 127.0.0.1 - - [23/Dec/2025 12:55:13] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 12:57:03,301 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-12-23 12:57:03,302 - INFO -  * Running on http://192.168.1.36:5000/ (Press CTRL+C to quit)
+2025-12-23 12:59:44,761 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-12-23 12:59:44,761 - INFO -  * Running on http://192.168.1.36:5000/ (Press CTRL+C to quit)
+2025-12-23 13:02:17,417 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-12-23 13:02:17,417 - INFO -  * Running on http://192.168.1.36:5000/ (Press CTRL+C to quit)
+2025-12-23 13:02:44,143 - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+2025-12-23 13:02:44,143 - INFO -  * Running on http://192.168.1.36:5000/ (Press CTRL+C to quit)
+2025-12-23 13:03:44,277 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-23 13:03:44,551 - WARNING -  * Debugger is active!
+2025-12-23 13:03:44,557 - INFO -  * Debugger PIN: 149-741-238
+2025-12-23 13:03:44,594 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-23 13:04:37,302 - INFO -  * Detected change in 'C:\\Users\\ASWIN\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\flask\\app.py', reloading
+2025-12-23 13:04:37,305 - INFO -  * Detected change in 'C:\\Users\\ASWIN\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-12-23 13:04:37,306 - INFO -  * Detected change in 'C:\\Users\\ASWIN\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\jinja2\\environment.py', reloading
+2025-12-23 13:04:37,307 - INFO -  * Detected change in 'C:\\Users\\ASWIN\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\jinja2\\loaders.py', reloading
+2025-12-23 13:04:37,308 - INFO - 127.0.0.1 - - [23/Dec/2025 13:04:37] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-23 13:04:37,605 - INFO - 127.0.0.1 - - [23/Dec/2025 13:04:37] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-12-23 13:04:37,702 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-23 13:04:38,013 - WARNING -  * Debugger is active!
+2025-12-23 13:04:38,020 - INFO -  * Debugger PIN: 149-741-238
+2025-12-23 13:04:38,055 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-23 13:04:38,107 - INFO - 127.0.0.1 - - [23/Dec/2025 13:04:38] "GET /?__debugger__=yes&cmd=resource&f=ubuntu.ttf HTTP/1.1" 200 -
+2025-12-23 13:04:38,354 - INFO - 127.0.0.1 - - [23/Dec/2025 13:04:38] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-23 13:04:50,934 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 13:04:50,934 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 13:04:50,935 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 13:04:51,346 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-23 13:04:51,640 - WARNING -  * Debugger is active!
+2025-12-23 13:04:51,644 - INFO -  * Debugger PIN: 149-741-238
+2025-12-23 13:04:51,676 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-23 13:04:55,566 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-23 13:04:55,834 - WARNING -  * Debugger is active!
+2025-12-23 13:04:55,838 - INFO -  * Debugger PIN: 149-741-238
+2025-12-23 13:04:55,868 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-23 13:04:59,745 - INFO - 127.0.0.1 - - [23/Dec/2025 13:04:59] "GET / HTTP/1.1" 200 -
+2025-12-23 13:04:59,814 - INFO - 127.0.0.1 - - [23/Dec/2025 13:04:59] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-23 13:05:00,001 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:00] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-12-23 13:05:02,710 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:02] "GET /register HTTP/1.1" 200 -
+2025-12-23 13:05:02,955 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:05:02,955 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:02] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:05:04,104 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:04] "GET /login HTTP/1.1" 200 -
+2025-12-23 13:05:04,409 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:05:04,440 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:04] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:05:10,284 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:10] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-23 13:05:10,297 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:10] "GET /upload HTTP/1.1" 200 -
+2025-12-23 13:05:10,338 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:05:10,639 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:10] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:05:13,984 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:13] "GET /files HTTP/1.1" 200 -
+2025-12-23 13:05:14,211 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:05:14,243 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:14] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:05:15,895 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:15] "GET /upload HTTP/1.1" 200 -
+2025-12-23 13:05:16,198 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:05:16,230 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:16] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:05:22,499 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:22] "[32mPOST /upload HTTP/1.1[0m" 302 -
+2025-12-23 13:05:22,505 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:22] "GET /files HTTP/1.1" 200 -
+2025-12-23 13:05:22,740 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:05:22,832 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:22] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:05:33,629 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:33] "[32mGET /delete/1766473664_Database_Worksheet_2.pdf HTTP/1.1[0m" 302 -
+2025-12-23 13:05:33,931 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:33] "GET /files HTTP/1.1" 200 -
+2025-12-23 13:05:34,258 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:05:34,259 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:34] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:05:36,385 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:36] "GET /upload HTTP/1.1" 200 -
+2025-12-23 13:05:36,687 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:05:36,719 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:36] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:05:38,514 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:38] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-23 13:05:38,760 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:38] "GET /login HTTP/1.1" 200 -
+2025-12-23 13:05:38,778 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:05:39,086 - INFO - 127.0.0.1 - - [23/Dec/2025 13:05:39] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:07:14,574 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:14] "GET /login HTTP/1.1" 200 -
+2025-12-23 13:07:14,655 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:14] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-23 13:07:14,825 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:14] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:07:17,844 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:17] "GET /register HTTP/1.1" 200 -
+2025-12-23 13:07:18,063 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:07:18,108 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:18] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:07:19,629 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:19] "GET /login HTTP/1.1" 200 -
+2025-12-23 13:07:19,934 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:07:19,952 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:19] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:07:26,020 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:26] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-23 13:07:26,027 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:26] "GET /upload HTTP/1.1" 200 -
+2025-12-23 13:07:26,065 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:07:26,353 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:26] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:07:29,167 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:29] "GET /files HTTP/1.1" 200 -
+2025-12-23 13:07:29,389 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:07:29,434 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:29] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:07:33,219 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:33] "GET /upload HTTP/1.1" 200 -
+2025-12-23 13:07:33,531 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 13:07:33,539 - INFO - 127.0.0.1 - - [23/Dec/2025 13:07:33] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 13:09:50,130 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 13:09:50,132 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 13:09:50,133 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 13:09:50,133 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 13:09:51,092 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-23 13:09:51,474 - WARNING -  * Debugger is active!
+2025-12-23 13:09:51,480 - INFO -  * Debugger PIN: 149-741-238
+2025-12-23 13:09:51,526 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-23 13:09:54,776 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-23 13:09:55,044 - WARNING -  * Debugger is active!
+2025-12-23 13:09:55,048 - INFO -  * Debugger PIN: 149-741-238
+2025-12-23 13:09:55,078 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-23 13:10:05,321 - INFO - 127.0.0.1 - - [23/Dec/2025 13:10:05] "GET /upload HTTP/1.1" 200 -
+2025-12-23 13:10:05,525 - INFO - 127.0.0.1 - - [23/Dec/2025 13:10:05] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-23 13:10:05,582 - INFO - 127.0.0.1 - - [23/Dec/2025 13:10:05] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 15:45:57,765 - INFO - 192.168.1.36 - - [23/Dec/2025 15:45:57] "GET / HTTP/1.1" 200 -
+2025-12-23 15:45:58,035 - INFO - 192.168.1.36 - - [23/Dec/2025 15:45:58] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-12-23 15:45:58,036 - INFO - 192.168.1.36 - - [23/Dec/2025 15:45:58] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-23 15:45:58,191 - INFO - 192.168.1.36 - - [23/Dec/2025 15:45:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-23 22:14:15,679 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-23 22:14:16,167 - WARNING -  * Debugger is active!
+2025-12-23 22:14:16,176 - INFO -  * Debugger PIN: 149-741-238
+2025-12-23 22:14:16,227 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-23 22:14:38,772 - INFO - 127.0.0.1 - - [23/Dec/2025 22:14:38] "GET / HTTP/1.1" 200 -
+2025-12-23 22:14:39,285 - INFO - 127.0.0.1 - - [23/Dec/2025 22:14:39] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-23 22:14:39,285 - INFO - 127.0.0.1 - - [23/Dec/2025 22:14:39] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-12-23 22:14:39,439 - INFO - 127.0.0.1 - - [23/Dec/2025 22:14:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-23 22:14:47,951 - INFO - 127.0.0.1 - - [23/Dec/2025 22:14:47] "GET /register HTTP/1.1" 200 -
+2025-12-23 22:14:48,151 - INFO - 127.0.0.1 - - [23/Dec/2025 22:14:48] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:14:48,154 - INFO - 127.0.0.1 - - [23/Dec/2025 22:14:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:15:14,994 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:14] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-23 22:15:15,234 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:15] "GET /login HTTP/1.1" 200 -
+2025-12-23 22:15:15,379 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:15:15,438 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:15] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:15:27,633 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:27] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-23 22:15:27,781 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:27] "GET /upload HTTP/1.1" 200 -
+2025-12-23 22:15:27,961 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:15:27,964 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:27] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:15:52,609 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:52] "[32mPOST /upload HTTP/1.1[0m" 302 -
+2025-12-23 22:15:52,830 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:52] "GET /files HTTP/1.1" 200 -
+2025-12-23 22:15:53,080 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:15:53,090 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:53] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:15:58,627 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:58] "GET /upload HTTP/1.1" 200 -
+2025-12-23 22:15:59,048 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:59] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:15:59,358 - INFO - 127.0.0.1 - - [23/Dec/2025 22:15:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:16:01,635 - INFO - 127.0.0.1 - - [23/Dec/2025 22:16:01] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-23 22:16:01,740 - INFO - 127.0.0.1 - - [23/Dec/2025 22:16:01] "GET /login HTTP/1.1" 200 -
+2025-12-23 22:16:01,899 - INFO - 127.0.0.1 - - [23/Dec/2025 22:16:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:16:01,907 - INFO - 127.0.0.1 - - [23/Dec/2025 22:16:01] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:16:28,110 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 22:16:28,111 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 22:16:28,112 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 22:16:28,112 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main\\app.py', reloading
+2025-12-23 22:16:28,447 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-23 22:16:29,090 - WARNING -  * Debugger is active!
+2025-12-23 22:16:29,099 - INFO -  * Debugger PIN: 149-741-238
+2025-12-23 22:16:29,157 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-23 22:31:49,490 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-23 22:31:49,975 - WARNING -  * Debugger is active!
+2025-12-23 22:31:49,983 - INFO -  * Debugger PIN: 149-741-238
+2025-12-23 22:31:50,055 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-23 22:31:59,044 - INFO - 127.0.0.1 - - [23/Dec/2025 22:31:59] "GET / HTTP/1.1" 200 -
+2025-12-23 22:31:59,809 - INFO - 127.0.0.1 - - [23/Dec/2025 22:31:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:31:59,826 - INFO - 127.0.0.1 - - [23/Dec/2025 22:31:59] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:32:04,813 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:04] "GET /register HTTP/1.1" 200 -
+2025-12-23 22:32:05,046 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:05] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:32:05,049 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:32:27,159 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:27] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-23 22:32:27,340 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:27] "GET /login HTTP/1.1" 200 -
+2025-12-23 22:32:27,583 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:27] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:32:27,585 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:27] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:32:37,296 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:37] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-23 22:32:37,449 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:37] "GET /upload HTTP/1.1" 200 -
+2025-12-23 22:32:37,608 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:37] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:32:37,624 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:37] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:32:59,549 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:59] "[32mPOST /upload HTTP/1.1[0m" 302 -
+2025-12-23 22:32:59,731 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:59] "GET /files HTTP/1.1" 200 -
+2025-12-23 22:32:59,882 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:32:59,884 - INFO - 127.0.0.1 - - [23/Dec/2025 22:32:59] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:33:02,403 - INFO - 127.0.0.1 - - [23/Dec/2025 22:33:02] "GET /upload HTTP/1.1" 200 -
+2025-12-23 22:33:02,601 - INFO - 127.0.0.1 - - [23/Dec/2025 22:33:02] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:33:02,603 - INFO - 127.0.0.1 - - [23/Dec/2025 22:33:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-23 22:33:07,949 - INFO - 127.0.0.1 - - [23/Dec/2025 22:33:07] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-23 22:33:08,080 - INFO - 127.0.0.1 - - [23/Dec/2025 22:33:08] "GET /login HTTP/1.1" 200 -
+2025-12-23 22:33:08,321 - INFO - 127.0.0.1 - - [23/Dec/2025 22:33:08] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-23 22:33:08,323 - INFO - 127.0.0.1 - - [23/Dec/2025 22:33:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 12:24:44,459 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 12:24:44,712 - WARNING -  * Debugger is active!
+2025-12-24 12:24:44,728 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 12:24:44,764 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 12:25:03,394 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:03] "GET / HTTP/1.1" 200 -
+2025-12-24 12:25:03,589 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:03] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-12-24 12:25:03,589 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:03] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-24 12:25:03,695 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:03] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-24 12:25:06,452 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:06] "GET /register HTTP/1.1" 200 -
+2025-12-24 12:25:06,645 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 12:25:06,645 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:06] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 12:25:25,892 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:25] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 12:25:25,974 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:25] "GET /login HTTP/1.1" 200 -
+2025-12-24 12:25:26,067 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:26] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 12:25:26,068 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:26] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 12:25:31,700 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:31] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-24 12:25:31,788 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:31] "GET /upload HTTP/1.1" 200 -
+2025-12-24 12:25:31,903 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 12:25:31,903 - INFO - 127.0.0.1 - - [24/Dec/2025 12:25:31] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 12:26:11,426 - INFO - 127.0.0.1 - - [24/Dec/2025 12:26:11] "[32mPOST /upload HTTP/1.1[0m" 302 -
+2025-12-24 12:26:11,564 - INFO - 127.0.0.1 - - [24/Dec/2025 12:26:11] "GET /files HTTP/1.1" 200 -
+2025-12-24 12:26:11,708 - INFO - 127.0.0.1 - - [24/Dec/2025 12:26:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 12:26:11,708 - INFO - 127.0.0.1 - - [24/Dec/2025 12:26:11] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 12:26:16,375 - INFO - 127.0.0.1 - - [24/Dec/2025 12:26:16] "GET /upload HTTP/1.1" 200 -
+2025-12-24 12:26:16,477 - INFO - 127.0.0.1 - - [24/Dec/2025 12:26:16] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 12:26:16,478 - INFO - 127.0.0.1 - - [24/Dec/2025 12:26:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 12:26:42,603 - INFO - 127.0.0.1 - - [24/Dec/2025 12:26:42] "[33mPOST /textbee HTTP/1.1[0m" 404 -
+2025-12-24 12:27:46,726 - INFO - 127.0.0.1 - - [24/Dec/2025 12:27:46] "[33mPOST /textbee HTTP/1.1[0m" 404 -
+2025-12-24 18:00:18,720 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 18:00:19,017 - WARNING -  * Debugger is active!
+2025-12-24 18:00:19,021 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 18:00:19,063 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 18:01:32,000 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 18:01:32,307 - WARNING -  * Debugger is active!
+2025-12-24 18:01:32,312 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 18:01:32,348 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 18:02:25,172 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 18:02:25,444 - WARNING -  * Debugger is active!
+2025-12-24 18:02:25,444 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 18:02:25,475 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 18:02:28,978 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:28] "GET / HTTP/1.1" 200 -
+2025-12-24 18:02:29,059 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:29] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-12-24 18:02:29,059 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:29] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-24 18:02:32,822 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:32] "GET / HTTP/1.1" 200 -
+2025-12-24 18:02:32,839 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:02:32,841 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:32] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:02:47,040 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:47] "GET /register HTTP/1.1" 200 -
+2025-12-24 18:02:47,072 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:02:47,074 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:47] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:02:51,277 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:51] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:02:51,295 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:51] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:02:51,303 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:51] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:02:53,682 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:53] "GET /register HTTP/1.1" 200 -
+2025-12-24 18:02:53,702 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:02:53,703 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:53] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:02:58,815 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:58] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:02:58,838 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:02:58,841 - INFO - 127.0.0.1 - - [24/Dec/2025 18:02:58] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:03:28,087 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:28] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:03:28,103 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:03:28,105 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:28] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:03:32,023 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:32] "GET / HTTP/1.1" 200 -
+2025-12-24 18:03:32,046 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:03:32,050 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:32] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:03:46,231 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:46] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-24 18:03:46,326 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:46] "GET /upload HTTP/1.1" 200 -
+2025-12-24 18:03:46,440 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:03:46,518 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:46] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:03:54,795 - INFO - 127.0.0.1 - - [24/Dec/2025 18:03:54] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-24 18:04:07,539 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:07] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-24 18:04:11,507 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:11] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-24 18:04:11,630 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:11] "GET /upload HTTP/1.1" 200 -
+2025-12-24 18:04:11,808 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:11] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:04:11,808 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:04:25,999 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:25] "GET / HTTP/1.1" 200 -
+2025-12-24 18:04:26,137 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:26] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-24 18:04:26,192 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:26] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-12-24 18:04:26,371 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-24 18:04:28,457 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:28] "GET /register HTTP/1.1" 200 -
+2025-12-24 18:04:28,606 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:04:28,606 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:28] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:04:33,351 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:33] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:04:33,495 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:04:33,550 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:33] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:04:35,226 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:35] "GET /register HTTP/1.1" 200 -
+2025-12-24 18:04:35,395 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:04:35,396 - INFO - 127.0.0.1 - - [24/Dec/2025 18:04:35] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:05:01,516 - INFO - 127.0.0.1 - - [24/Dec/2025 18:05:01] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 18:05:01,622 - INFO - 127.0.0.1 - - [24/Dec/2025 18:05:01] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:05:01,742 - INFO - 127.0.0.1 - - [24/Dec/2025 18:05:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:05:01,743 - INFO - 127.0.0.1 - - [24/Dec/2025 18:05:01] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:05:54,413 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 18:05:54,667 - WARNING -  * Debugger is active!
+2025-12-24 18:05:54,667 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 18:05:54,700 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 18:05:59,483 - INFO - 127.0.0.1 - - [24/Dec/2025 18:05:59] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-24 18:06:04,207 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:04] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-24 18:06:04,309 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:04] "GET /upload HTTP/1.1" 200 -
+2025-12-24 18:06:04,570 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:06:04,572 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:04] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:06:06,408 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:06] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-24 18:06:06,511 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:06] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:06:06,622 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:06] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:06:06,622 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:06:10,274 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:10] "GET /register HTTP/1.1" 200 -
+2025-12-24 18:06:10,417 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:06:10,470 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:10] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:06:20,551 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:20] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 18:06:20,699 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:20] "GET /register HTTP/1.1" 200 -
+2025-12-24 18:06:20,847 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:06:20,848 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:20] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:06:35,973 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:35] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 18:06:36,157 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:36] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:06:36,290 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:06:36,290 - INFO - 127.0.0.1 - - [24/Dec/2025 18:06:36] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:52:43,107 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 18:52:43,375 - WARNING -  * Debugger is active!
+2025-12-24 18:52:43,380 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 18:52:43,421 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 18:52:52,993 - INFO - 127.0.0.1 - - [24/Dec/2025 18:52:52] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:52:53,188 - INFO - 127.0.0.1 - - [24/Dec/2025 18:52:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:52:53,220 - INFO - 127.0.0.1 - - [24/Dec/2025 18:52:53] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:52:55,957 - INFO - 127.0.0.1 - - [24/Dec/2025 18:52:55] "GET /register HTTP/1.1" 200 -
+2025-12-24 18:52:56,057 - INFO - 127.0.0.1 - - [24/Dec/2025 18:52:56] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:52:56,060 - INFO - 127.0.0.1 - - [24/Dec/2025 18:52:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:53:17,002 - INFO - 127.0.0.1 - - [24/Dec/2025 18:53:17] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 18:53:17,083 - INFO - 127.0.0.1 - - [24/Dec/2025 18:53:17] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:53:17,181 - INFO - 127.0.0.1 - - [24/Dec/2025 18:53:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:53:17,183 - INFO - 127.0.0.1 - - [24/Dec/2025 18:53:17] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:54:34,083 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 18:54:34,348 - WARNING -  * Debugger is active!
+2025-12-24 18:54:34,363 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 18:54:34,395 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 18:54:43,966 - INFO - 127.0.0.1 - - [24/Dec/2025 18:54:43] "GET /register HTTP/1.1" 200 -
+2025-12-24 18:54:44,145 - INFO - 127.0.0.1 - - [24/Dec/2025 18:54:44] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:54:44,154 - INFO - 127.0.0.1 - - [24/Dec/2025 18:54:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:54:56,820 - INFO - 127.0.0.1 - - [24/Dec/2025 18:54:56] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 18:54:56,907 - INFO - 127.0.0.1 - - [24/Dec/2025 18:54:56] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:54:57,018 - INFO - 127.0.0.1 - - [24/Dec/2025 18:54:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:54:57,019 - INFO - 127.0.0.1 - - [24/Dec/2025 18:54:57] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:59:25,326 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 18:59:25,588 - WARNING -  * Debugger is active!
+2025-12-24 18:59:25,595 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 18:59:25,632 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 18:59:30,104 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:30] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:59:30,251 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:30] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:59:30,282 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:30] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:59:32,806 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:32] "GET /register HTTP/1.1" 200 -
+2025-12-24 18:59:32,907 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:59:32,909 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:32] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:59:41,589 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:41] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 18:59:41,675 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:41] "GET /register HTTP/1.1" 200 -
+2025-12-24 18:59:41,769 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:59:41,772 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:41] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 18:59:52,098 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:52] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 18:59:52,191 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:52] "GET /login HTTP/1.1" 200 -
+2025-12-24 18:59:52,300 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:52] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 18:59:52,301 - INFO - 127.0.0.1 - - [24/Dec/2025 18:59:52] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:02:37,667 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 19:02:37,954 - WARNING -  * Debugger is active!
+2025-12-24 19:02:37,954 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 19:02:38,002 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 19:02:43,314 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:43] "GET /login HTTP/1.1" 200 -
+2025-12-24 19:02:43,488 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:43] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:02:43,491 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:02:44,493 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:44] "GET /login HTTP/1.1" 200 -
+2025-12-24 19:02:44,618 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:02:44,656 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:44] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:02:44,835 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:44] "GET /login HTTP/1.1" 200 -
+2025-12-24 19:02:44,932 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:02:44,932 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:44] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:02:55,976 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:55] "GET / HTTP/1.1" 200 -
+2025-12-24 19:02:56,121 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:02:56,151 - INFO - 127.0.0.1 - - [24/Dec/2025 19:02:56] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:03:04,891 - INFO - 127.0.0.1 - - [24/Dec/2025 19:03:04] "GET /register HTTP/1.1" 200 -
+2025-12-24 19:03:05,000 - INFO - 127.0.0.1 - - [24/Dec/2025 19:03:05] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:03:05,000 - INFO - 127.0.0.1 - - [24/Dec/2025 19:03:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:03:15,900 - INFO - 127.0.0.1 - - [24/Dec/2025 19:03:15] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 19:03:15,983 - INFO - 127.0.0.1 - - [24/Dec/2025 19:03:15] "GET /login HTTP/1.1" 200 -
+2025-12-24 19:03:16,084 - INFO - 127.0.0.1 - - [24/Dec/2025 19:03:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:03:16,117 - INFO - 127.0.0.1 - - [24/Dec/2025 19:03:16] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:22:16,070 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 19:22:16,657 - WARNING -  * Debugger is active!
+2025-12-24 19:22:16,671 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 19:22:16,720 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 19:22:22,527 - INFO - 127.0.0.1 - - [24/Dec/2025 19:22:22] "GET /login HTTP/1.1" 200 -
+2025-12-24 19:22:22,868 - INFO - 127.0.0.1 - - [24/Dec/2025 19:22:22] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:22:22,875 - INFO - 127.0.0.1 - - [24/Dec/2025 19:22:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:22:25,065 - INFO - 127.0.0.1 - - [24/Dec/2025 19:22:25] "GET /register HTTP/1.1" 200 -
+2025-12-24 19:22:25,118 - INFO - 127.0.0.1 - - [24/Dec/2025 19:22:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:22:25,118 - INFO - 127.0.0.1 - - [24/Dec/2025 19:22:25] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:22:36,422 - INFO - 127.0.0.1 - - [24/Dec/2025 19:22:36] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 19:22:36,430 - INFO - 127.0.0.1 - - [24/Dec/2025 19:22:36] "GET /register HTTP/1.1" 200 -
+2025-12-24 19:22:36,480 - INFO - 127.0.0.1 - - [24/Dec/2025 19:22:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:22:36,487 - INFO - 127.0.0.1 - - [24/Dec/2025 19:22:36] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:23:28,202 - INFO - 127.0.0.1 - - [24/Dec/2025 19:23:28] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 19:23:28,234 - INFO - 127.0.0.1 - - [24/Dec/2025 19:23:28] "GET /verify_otp HTTP/1.1" 200 -
+2025-12-24 19:23:46,041 - INFO - 127.0.0.1 - - [24/Dec/2025 19:23:46] "POST /verify_otp HTTP/1.1" 200 -
+2025-12-24 19:24:28,302 - INFO - 127.0.0.1 - - [24/Dec/2025 19:24:28] "[32mPOST /verify_otp HTTP/1.1[0m" 302 -
+2025-12-24 19:24:28,315 - INFO - 127.0.0.1 - - [24/Dec/2025 19:24:28] "GET /login HTTP/1.1" 200 -
+2025-12-24 19:24:28,349 - INFO - 127.0.0.1 - - [24/Dec/2025 19:24:28] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:24:28,356 - INFO - 127.0.0.1 - - [24/Dec/2025 19:24:28] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:27:51,991 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 19:27:52,697 - WARNING -  * Debugger is active!
+2025-12-24 19:27:52,721 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 19:27:52,891 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 19:27:55,786 - INFO - 127.0.0.1 - - [24/Dec/2025 19:27:55] "GET /login HTTP/1.1" 200 -
+2025-12-24 19:27:56,121 - INFO - 127.0.0.1 - - [24/Dec/2025 19:27:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:27:56,123 - INFO - 127.0.0.1 - - [24/Dec/2025 19:27:56] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:27:57,791 - INFO - 127.0.0.1 - - [24/Dec/2025 19:27:57] "GET /register HTTP/1.1" 200 -
+2025-12-24 19:27:57,828 - INFO - 127.0.0.1 - - [24/Dec/2025 19:27:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:27:57,831 - INFO - 127.0.0.1 - - [24/Dec/2025 19:27:57] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:28:12,495 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:12] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 19:28:12,510 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:12] "GET /register HTTP/1.1" 200 -
+2025-12-24 19:28:12,545 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:12] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:28:12,547 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:12] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:28:25,409 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:25] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 19:28:25,422 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:25] "GET /register HTTP/1.1" 200 -
+2025-12-24 19:28:25,461 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:25] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:28:25,463 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:25] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:28:51,210 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 19:28:51,918 - WARNING -  * Debugger is active!
+2025-12-24 19:28:51,941 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 19:28:52,093 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 19:28:54,001 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:54] "GET /register HTTP/1.1" 200 -
+2025-12-24 19:28:54,314 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:54] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:28:54,314 - INFO - 127.0.0.1 - - [24/Dec/2025 19:28:54] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:29:01,986 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:01] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 19:29:01,993 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:01] "GET /register HTTP/1.1" 200 -
+2025-12-24 19:29:02,036 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:29:02,042 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:02] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:29:10,188 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 19:29:10,188 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 19:29:10,188 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 19:29:10,188 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 19:29:11,320 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 19:29:11,864 - WARNING -  * Debugger is active!
+2025-12-24 19:29:11,864 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 19:29:11,926 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 19:29:19,385 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:19] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 19:29:19,414 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:19] "GET /register HTTP/1.1" 200 -
+2025-12-24 19:29:19,725 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:29:19,729 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:19] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:29:34,389 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:34] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 19:29:34,406 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:34] "GET /register HTTP/1.1" 200 -
+2025-12-24 19:29:34,435 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:29:34,442 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:34] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:29:41,392 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:41] "GET /login HTTP/1.1" 200 -
+2025-12-24 19:29:41,445 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:29:41,449 - INFO - 127.0.0.1 - - [24/Dec/2025 19:29:41] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:50:14,073 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 19:50:14,081 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 19:50:14,083 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 19:50:15,096 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 19:50:16,905 - WARNING -  * Debugger is active!
+2025-12-24 19:50:16,926 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 19:50:17,115 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 19:50:38,080 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 19:50:38,711 - WARNING -  * Debugger is active!
+2025-12-24 19:50:38,723 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 19:50:38,834 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 19:50:46,456 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:46] "GET /login HTTP/1.1" 200 -
+2025-12-24 19:50:46,881 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:46] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:50:46,886 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:46] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 19:50:53,330 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:53] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-24 19:50:53,457 - INFO -  * Detected change in 'C:\\Users\\ASWIN\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\flask\\app.py', reloading
+2025-12-24 19:50:53,505 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:53] "[35m[1mGET /upload HTTP/1.1[0m" 500 -
+2025-12-24 19:50:53,505 - INFO -  * Detected change in 'C:\\Users\\ASWIN\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\flask\\sessions.py', reloading
+2025-12-24 19:50:53,788 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 19:50:55,187 - WARNING -  * Debugger is active!
+2025-12-24 19:50:55,220 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 19:50:55,413 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 19:50:55,448 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:55] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-24 19:50:55,492 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:55] "[35m[1mGET /upload HTTP/1.1[0m" 500 -
+2025-12-24 19:50:55,827 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:55] "GET /upload?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-12-24 19:50:55,893 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:55] "GET /upload?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-24 19:50:55,976 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:55] "GET /upload?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-24 19:50:55,991 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:55] "GET /upload?__debugger__=yes&cmd=resource&f=ubuntu.ttf HTTP/1.1" 200 -
+2025-12-24 19:50:56,025 - INFO - 127.0.0.1 - - [24/Dec/2025 19:50:56] "GET /upload?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-24 19:51:02,404 - INFO - 127.0.0.1 - - [24/Dec/2025 19:51:02] "[33mGET /landing HTTP/1.1[0m" 404 -
+2025-12-24 19:54:29,332 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 19:54:29,905 - WARNING -  * Debugger is active!
+2025-12-24 19:54:29,925 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 19:54:29,997 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 19:54:36,978 - INFO - 127.0.0.1 - - [24/Dec/2025 19:54:36] "GET / HTTP/1.1" 200 -
+2025-12-24 19:54:37,353 - INFO - 127.0.0.1 - - [24/Dec/2025 19:54:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-24 19:54:56,970 - INFO - 127.0.0.1 - - [24/Dec/2025 19:54:56] "GET /login HTTP/1.1" 200 -
+2025-12-24 19:54:57,313 - INFO - 127.0.0.1 - - [24/Dec/2025 19:54:57] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-12-24 19:54:57,344 - INFO - 127.0.0.1 - - [24/Dec/2025 19:54:57] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 19:56:51,719 - INFO - 127.0.0.1 - - [24/Dec/2025 19:56:51] "GET / HTTP/1.1" 200 -
+2025-12-24 19:58:07,512 - INFO - 127.0.0.1 - - [24/Dec/2025 19:58:07] "GET / HTTP/1.1" 200 -
+2025-12-24 19:59:52,199 - INFO - 127.0.0.1 - - [24/Dec/2025 19:59:52] "GET / HTTP/1.1" 200 -
+2025-12-24 20:00:04,929 - INFO - 127.0.0.1 - - [24/Dec/2025 20:00:04] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:00:05,014 - INFO - 127.0.0.1 - - [24/Dec/2025 20:00:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:00:05,014 - INFO - 127.0.0.1 - - [24/Dec/2025 20:00:05] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:00:08,032 - INFO - 127.0.0.1 - - [24/Dec/2025 20:00:08] "GET /register HTTP/1.1" 200 -
+2025-12-24 20:00:08,099 - INFO - 127.0.0.1 - - [24/Dec/2025 20:00:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:00:08,109 - INFO - 127.0.0.1 - - [24/Dec/2025 20:00:08] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:00:09,838 - INFO - 127.0.0.1 - - [24/Dec/2025 20:00:09] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:00:09,883 - INFO - 127.0.0.1 - - [24/Dec/2025 20:00:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:00:09,906 - INFO - 127.0.0.1 - - [24/Dec/2025 20:00:09] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:01:47,606 - INFO - 127.0.0.1 - - [24/Dec/2025 20:01:47] "GET / HTTP/1.1" 200 -
+2025-12-24 20:01:52,995 - INFO - 127.0.0.1 - - [24/Dec/2025 20:01:52] "GET / HTTP/1.1" 200 -
+2025-12-24 20:02:07,213 - INFO - 127.0.0.1 - - [24/Dec/2025 20:02:07] "GET / HTTP/1.1" 200 -
+2025-12-24 20:02:07,878 - INFO - 127.0.0.1 - - [24/Dec/2025 20:02:07] "GET / HTTP/1.1" 200 -
+2025-12-24 20:06:05,949 - INFO - 127.0.0.1 - - [24/Dec/2025 20:06:05] "GET / HTTP/1.1" 200 -
+2025-12-24 20:08:40,540 - INFO - 127.0.0.1 - - [24/Dec/2025 20:08:40] "GET / HTTP/1.1" 200 -
+2025-12-24 20:09:14,011 - INFO - 127.0.0.1 - - [24/Dec/2025 20:09:14] "GET / HTTP/1.1" 200 -
+2025-12-24 20:09:24,441 - INFO - 127.0.0.1 - - [24/Dec/2025 20:09:24] "[31m[1mPOST / HTTP/1.1[0m" 405 -
+2025-12-24 20:09:40,859 - INFO - 127.0.0.1 - - [24/Dec/2025 20:09:40] "GET / HTTP/1.1" 200 -
+2025-12-24 20:10:02,747 - INFO - 127.0.0.1 - - [24/Dec/2025 20:10:02] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:10:02,836 - INFO - 127.0.0.1 - - [24/Dec/2025 20:10:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:10:02,848 - INFO - 127.0.0.1 - - [24/Dec/2025 20:10:02] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:10:08,187 - INFO - 127.0.0.1 - - [24/Dec/2025 20:10:08] "GET /register HTTP/1.1" 200 -
+2025-12-24 20:10:08,252 - INFO - 127.0.0.1 - - [24/Dec/2025 20:10:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:10:08,270 - INFO - 127.0.0.1 - - [24/Dec/2025 20:10:08] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:10:10,638 - INFO - 127.0.0.1 - - [24/Dec/2025 20:10:10] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:10:10,708 - INFO - 127.0.0.1 - - [24/Dec/2025 20:10:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:10:10,717 - INFO - 127.0.0.1 - - [24/Dec/2025 20:10:10] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:11:22,311 - INFO - 127.0.0.1 - - [24/Dec/2025 20:11:22] "GET / HTTP/1.1" 200 -
+2025-12-24 20:12:37,372 - INFO - 127.0.0.1 - - [24/Dec/2025 20:12:37] "GET / HTTP/1.1" 200 -
+2025-12-24 20:16:13,685 - INFO - 127.0.0.1 - - [24/Dec/2025 20:16:13] "GET / HTTP/1.1" 200 -
+2025-12-24 20:16:29,455 - INFO - 127.0.0.1 - - [24/Dec/2025 20:16:29] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:16:29,529 - INFO - 127.0.0.1 - - [24/Dec/2025 20:16:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:16:29,529 - INFO - 127.0.0.1 - - [24/Dec/2025 20:16:29] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:16:38,339 - INFO - 127.0.0.1 - - [24/Dec/2025 20:16:38] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:16:38,389 - INFO - 127.0.0.1 - - [24/Dec/2025 20:16:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:16:38,418 - INFO - 127.0.0.1 - - [24/Dec/2025 20:16:38] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:21:18,575 - INFO - 127.0.0.1 - - [24/Dec/2025 20:21:18] "GET / HTTP/1.1" 200 -
+2025-12-24 20:21:20,192 - INFO - 127.0.0.1 - - [24/Dec/2025 20:21:20] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:21:20,283 - INFO - 127.0.0.1 - - [24/Dec/2025 20:21:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:21:20,287 - INFO - 127.0.0.1 - - [24/Dec/2025 20:21:20] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:21:30,963 - INFO - 127.0.0.1 - - [24/Dec/2025 20:21:30] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:21:31,081 - INFO - 127.0.0.1 - - [24/Dec/2025 20:21:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:21:31,090 - INFO - 127.0.0.1 - - [24/Dec/2025 20:21:31] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:23:56,825 - INFO - 127.0.0.1 - - [24/Dec/2025 20:23:56] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:23:56,893 - INFO - 127.0.0.1 - - [24/Dec/2025 20:23:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:23:56,903 - INFO - 127.0.0.1 - - [24/Dec/2025 20:23:56] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:24:04,674 - INFO - 127.0.0.1 - - [24/Dec/2025 20:24:04] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:24:04,725 - INFO - 127.0.0.1 - - [24/Dec/2025 20:24:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:24:04,732 - INFO - 127.0.0.1 - - [24/Dec/2025 20:24:04] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:31:30,631 - INFO - 127.0.0.1 - - [24/Dec/2025 20:31:30] "GET /register HTTP/1.1" 200 -
+2025-12-24 20:31:31,093 - INFO - 127.0.0.1 - - [24/Dec/2025 20:31:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:31:31,097 - INFO - 127.0.0.1 - - [24/Dec/2025 20:31:31] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:31:33,723 - INFO - 127.0.0.1 - - [24/Dec/2025 20:31:33] "GET /register HTTP/1.1" 200 -
+2025-12-24 20:31:33,813 - INFO - 127.0.0.1 - - [24/Dec/2025 20:31:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:31:33,813 - INFO - 127.0.0.1 - - [24/Dec/2025 20:31:33] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:35:29,482 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:29] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:35:29,568 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:35:29,687 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:29] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:35:35,878 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:35] "POST /login HTTP/1.1" 200 -
+2025-12-24 20:35:35,939 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:35:35,954 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:35] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:35:47,797 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:47] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-24 20:35:47,851 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:47] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:35:47,917 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:35:47,933 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:47] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:35:58,630 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:58] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:35:58,730 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:35:58,758 - INFO - 127.0.0.1 - - [24/Dec/2025 20:35:58] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:36:01,977 - INFO - 127.0.0.1 - - [24/Dec/2025 20:36:01] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:36:02,036 - INFO - 127.0.0.1 - - [24/Dec/2025 20:36:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:36:02,048 - INFO - 127.0.0.1 - - [24/Dec/2025 20:36:02] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:36:09,941 - INFO - 127.0.0.1 - - [24/Dec/2025 20:36:09] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:36:10,040 - INFO - 127.0.0.1 - - [24/Dec/2025 20:36:10] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:36:10,044 - INFO - 127.0.0.1 - - [24/Dec/2025 20:36:10] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:36:14,666 - INFO - 127.0.0.1 - - [24/Dec/2025 20:36:14] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:36:14,718 - INFO - 127.0.0.1 - - [24/Dec/2025 20:36:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:36:14,720 - INFO - 127.0.0.1 - - [24/Dec/2025 20:36:14] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:37:58,201 - INFO - 127.0.0.1 - - [24/Dec/2025 20:37:58] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:37:58,297 - INFO - 127.0.0.1 - - [24/Dec/2025 20:37:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:37:58,306 - INFO - 127.0.0.1 - - [24/Dec/2025 20:37:58] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:38:14,756 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:14] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:38:14,819 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:14] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:38:14,829 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:14] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:38:17,180 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:17] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:38:17,260 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:38:17,260 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:17] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:38:19,152 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:19] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:38:19,225 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:38:19,237 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:19] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:38:22,425 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:22] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:38:22,480 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:38:22,501 - INFO - 127.0.0.1 - - [24/Dec/2025 20:38:22] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:43:52,936 - INFO - 127.0.0.1 - - [24/Dec/2025 20:43:52] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:44:20,313 - INFO - 127.0.0.1 - - [24/Dec/2025 20:44:20] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:44:34,499 - INFO - 127.0.0.1 - - [24/Dec/2025 20:44:34] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:44:34,560 - INFO - 127.0.0.1 - - [24/Dec/2025 20:44:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:44:34,560 - INFO - 127.0.0.1 - - [24/Dec/2025 20:44:34] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:44:38,775 - INFO - 127.0.0.1 - - [24/Dec/2025 20:44:38] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:44:40,548 - INFO - 127.0.0.1 - - [24/Dec/2025 20:44:40] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:44:40,625 - INFO - 127.0.0.1 - - [24/Dec/2025 20:44:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:44:40,630 - INFO - 127.0.0.1 - - [24/Dec/2025 20:44:40] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:44:44,067 - INFO - 127.0.0.1 - - [24/Dec/2025 20:44:44] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:47:42,303 - INFO - 127.0.0.1 - - [24/Dec/2025 20:47:42] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:51:50,658 - INFO - 127.0.0.1 - - [24/Dec/2025 20:51:50] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:51:59,357 - INFO - 127.0.0.1 - - [24/Dec/2025 20:51:59] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:51:59,445 - INFO - 127.0.0.1 - - [24/Dec/2025 20:51:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:51:59,445 - INFO - 127.0.0.1 - - [24/Dec/2025 20:51:59] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:52:01,814 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:01] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:52:02,910 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:02] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:52:02,984 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:02] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:52:02,985 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:02] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:52:05,648 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:05] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:52:11,178 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:11] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:52:11,240 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:52:11,240 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:11] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:52:14,881 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:14] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:52:15,724 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:15] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:52:15,789 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:15] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:52:15,791 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:15] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:52:17,499 - INFO - 127.0.0.1 - - [24/Dec/2025 20:52:17] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:57:38,143 - INFO - 127.0.0.1 - - [24/Dec/2025 20:57:38] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:57:38,219 - INFO - 127.0.0.1 - - [24/Dec/2025 20:57:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:57:38,219 - INFO - 127.0.0.1 - - [24/Dec/2025 20:57:38] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:59:27,966 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:27] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:59:30,932 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:30] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:59:32,658 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:32] "GET /files HTTP/1.1" 200 -
+2025-12-24 20:59:33,639 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:33] "GET /upload HTTP/1.1" 200 -
+2025-12-24 20:59:35,714 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:35] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-24 20:59:35,740 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:35] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:59:35,788 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:59:35,804 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:35] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:59:38,081 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:38] "GET /register HTTP/1.1" 200 -
+2025-12-24 20:59:38,138 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:38] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:59:38,143 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:38] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:59:40,462 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:40] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:59:40,528 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:40] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:59:40,532 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:40] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:59:43,179 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:43] "GET /register HTTP/1.1" 200 -
+2025-12-24 20:59:43,243 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:59:43,259 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:43] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:59:44,803 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:44] "GET /login HTTP/1.1" 200 -
+2025-12-24 20:59:44,862 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:59:44,870 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:44] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 20:59:47,500 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:47] "GET /register HTTP/1.1" 200 -
+2025-12-24 20:59:47,562 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 20:59:47,562 - INFO - 127.0.0.1 - - [24/Dec/2025 20:59:47] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:00:16,383 - INFO - 127.0.0.1 - - [24/Dec/2025 21:00:16] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 21:00:16,398 - INFO - 127.0.0.1 - - [24/Dec/2025 21:00:16] "GET /register HTTP/1.1" 200 -
+2025-12-24 21:00:16,449 - INFO - 127.0.0.1 - - [24/Dec/2025 21:00:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:00:16,460 - INFO - 127.0.0.1 - - [24/Dec/2025 21:00:16] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:00:43,694 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 21:00:43,695 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 21:00:43,696 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 21:00:43,697 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 21:00:44,673 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 21:00:46,585 - WARNING -  * Debugger is active!
+2025-12-24 21:00:46,610 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 21:00:46,808 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 21:00:56,619 - INFO - 127.0.0.1 - - [24/Dec/2025 21:00:56] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 21:00:56,654 - INFO - 127.0.0.1 - - [24/Dec/2025 21:00:56] "GET /verify_otp HTTP/1.1" 200 -
+2025-12-24 21:01:31,583 - INFO - 127.0.0.1 - - [24/Dec/2025 21:01:31] "GET /register HTTP/1.1" 200 -
+2025-12-24 21:04:02,023 - INFO - 127.0.0.1 - - [24/Dec/2025 21:04:02] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 21:04:02,058 - INFO - 127.0.0.1 - - [24/Dec/2025 21:04:02] "GET /verify_otp HTTP/1.1" 200 -
+2025-12-24 21:04:19,877 - INFO - 127.0.0.1 - - [24/Dec/2025 21:04:19] "[32mPOST /verify_otp HTTP/1.1[0m" 302 -
+2025-12-24 21:04:19,907 - INFO - 127.0.0.1 - - [24/Dec/2025 21:04:19] "GET /login HTTP/1.1" 200 -
+2025-12-24 21:04:20,282 - INFO - 127.0.0.1 - - [24/Dec/2025 21:04:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:04:20,282 - INFO - 127.0.0.1 - - [24/Dec/2025 21:04:20] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:04:30,087 - INFO - 127.0.0.1 - - [24/Dec/2025 21:04:30] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-24 21:04:30,122 - INFO - 127.0.0.1 - - [24/Dec/2025 21:04:30] "GET /upload HTTP/1.1" 200 -
+2025-12-24 21:04:44,008 - INFO - 127.0.0.1 - - [24/Dec/2025 21:04:44] "GET /files HTTP/1.1" 200 -
+2025-12-24 21:23:54,255 - INFO - 127.0.0.1 - - [24/Dec/2025 21:23:54] "GET /upload HTTP/1.1" 200 -
+2025-12-24 21:23:58,326 - INFO - 127.0.0.1 - - [24/Dec/2025 21:23:58] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-12-24 21:23:58,344 - INFO - 127.0.0.1 - - [24/Dec/2025 21:23:58] "GET /login HTTP/1.1" 200 -
+2025-12-24 21:23:58,408 - INFO - 127.0.0.1 - - [24/Dec/2025 21:23:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:23:58,418 - INFO - 127.0.0.1 - - [24/Dec/2025 21:23:58] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:24:05,718 - INFO - 127.0.0.1 - - [24/Dec/2025 21:24:05] "GET /register HTTP/1.1" 200 -
+2025-12-24 21:24:05,798 - INFO - 127.0.0.1 - - [24/Dec/2025 21:24:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:24:05,802 - INFO - 127.0.0.1 - - [24/Dec/2025 21:24:05] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:24:13,947 - INFO - 127.0.0.1 - - [24/Dec/2025 21:24:13] "[32mGET /upload HTTP/1.1[0m" 302 -
+2025-12-24 21:24:15,156 - INFO - 127.0.0.1 - - [24/Dec/2025 21:24:15] "[32mGET /files HTTP/1.1[0m" 302 -
+2025-12-24 21:24:17,573 - INFO - 127.0.0.1 - - [24/Dec/2025 21:24:17] "[32mGET /verify_otp HTTP/1.1[0m" 302 -
+2025-12-24 21:24:38,649 - INFO - 127.0.0.1 - - [24/Dec/2025 21:24:38] "GET / HTTP/1.1" 200 -
+2025-12-24 21:37:19,880 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:19] "[32mGET / HTTP/1.1[0m" 302 -
+2025-12-24 21:37:20,114 - INFO -  * Detected change in 'C:\\Users\\ASWIN\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\flask\\app.py', reloading
+2025-12-24 21:37:20,178 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:20] "[35m[1mGET /upload HTTP/1.1[0m" 500 -
+2025-12-24 21:37:20,178 - INFO -  * Detected change in 'C:\\Users\\ASWIN\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\flask\\sessions.py', reloading
+2025-12-24 21:37:20,799 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 21:37:22,397 - WARNING -  * Debugger is active!
+2025-12-24 21:37:22,427 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 21:37:22,617 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 21:37:23,939 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:23] "[32mGET /verify_otp HTTP/1.1[0m" 302 -
+2025-12-24 21:37:23,972 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:23] "GET /register HTTP/1.1" 200 -
+2025-12-24 21:37:24,380 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:37:24,380 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:24] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:37:29,617 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:29] "GET /login HTTP/1.1" 200 -
+2025-12-24 21:37:29,657 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:37:29,669 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:29] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:37:31,725 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:31] "GET /register HTTP/1.1" 200 -
+2025-12-24 21:37:31,782 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:31] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:37:31,782 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:31] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:37:34,581 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:34] "GET /login HTTP/1.1" 200 -
+2025-12-24 21:37:34,633 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:34] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:37:34,637 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:34] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:37:36,914 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:36] "GET /register HTTP/1.1" 200 -
+2025-12-24 21:37:36,960 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:36] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:37:36,967 - INFO - 127.0.0.1 - - [24/Dec/2025 21:37:36] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:42:50,545 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 21:42:50,548 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 21:42:51,032 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 21:48:32,943 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 21:48:33,608 - WARNING -  * Debugger is active!
+2025-12-24 21:48:33,608 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 21:48:33,719 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 21:48:39,546 - INFO - 127.0.0.1 - - [24/Dec/2025 21:48:39] "GET / HTTP/1.1" 200 -
+2025-12-24 21:48:41,653 - INFO - 127.0.0.1 - - [24/Dec/2025 21:48:41] "GET /login HTTP/1.1" 200 -
+2025-12-24 21:48:42,061 - INFO - 127.0.0.1 - - [24/Dec/2025 21:48:42] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:48:42,061 - INFO - 127.0.0.1 - - [24/Dec/2025 21:48:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:48:44,220 - INFO - 127.0.0.1 - - [24/Dec/2025 21:48:44] "GET /register HTTP/1.1" 200 -
+2025-12-24 21:48:44,278 - INFO - 127.0.0.1 - - [24/Dec/2025 21:48:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:48:44,293 - INFO - 127.0.0.1 - - [24/Dec/2025 21:48:44] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 21:50:35,782 - INFO - 127.0.0.1 - - [24/Dec/2025 21:50:35] "GET /register HTTP/1.1" 200 -
+2025-12-24 21:50:35,929 - INFO - 127.0.0.1 - - [24/Dec/2025 21:50:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-12-24 21:50:35,929 - INFO - 127.0.0.1 - - [24/Dec/2025 21:50:35] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-12-24 22:04:12,187 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 22:04:12,193 - INFO -  * Detected change in 'C:\\Vscode\\python\\Python-file-upload-server-main-Copy\\app.py', reloading
+2025-12-24 22:04:13,335 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 22:23:17,462 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 22:26:37,522 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 22:35:14,319 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 22:54:24,152 - WARNING -  * Debugger is active!
+2025-12-24 22:54:24,160 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 22:54:24,192 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 22:54:31,914 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-24 22:54:32,172 - WARNING -  * Debugger is active!
+2025-12-24 22:54:32,172 - INFO -  * Debugger PIN: 149-741-238
+2025-12-24 22:54:32,210 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-24 22:54:36,603 - INFO - 127.0.0.1 - - [24/Dec/2025 22:54:36] "GET /login HTTP/1.1" 200 -
+2025-12-24 22:54:38,420 - INFO - 127.0.0.1 - - [24/Dec/2025 22:54:38] "GET /login HTTP/1.1" 200 -
+2025-12-24 22:54:40,192 - INFO - 127.0.0.1 - - [24/Dec/2025 22:54:40] "GET /register HTTP/1.1" 200 -
+2025-12-24 22:55:00,751 - INFO - 127.0.0.1 - - [24/Dec/2025 22:55:00] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-24 22:55:00,760 - INFO - 127.0.0.1 - - [24/Dec/2025 22:55:00] "GET /login HTTP/1.1" 200 -
+2025-12-25 10:41:36,413 - INFO -  * Restarting with watchdog (windowsapi)
+2025-12-25 10:41:36,687 - WARNING -  * Debugger is active!
+2025-12-25 10:41:36,687 - INFO -  * Debugger PIN: 149-741-238
+2025-12-25 10:41:36,719 - INFO -  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+2025-12-25 10:41:41,949 - INFO - 127.0.0.1 - - [25/Dec/2025 10:41:41] "GET / HTTP/1.1" 200 -
+2025-12-25 10:41:42,879 - INFO - 127.0.0.1 - - [25/Dec/2025 10:41:42] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-25 10:41:45,694 - INFO - 127.0.0.1 - - [25/Dec/2025 10:41:45] "GET /register HTTP/1.1" 200 -
+2025-12-25 10:41:57,908 - INFO - 127.0.0.1 - - [25/Dec/2025 10:41:57] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-12-25 10:41:57,908 - INFO - 127.0.0.1 - - [25/Dec/2025 10:41:57] "GET /login HTTP/1.1" 200 -
+2025-12-25 10:42:08,055 - INFO - 127.0.0.1 - - [25/Dec/2025 10:42:08] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-12-25 10:42:08,068 - INFO - 127.0.0.1 - - [25/Dec/2025 10:42:08] "GET /verify-otp HTTP/1.1" 200 -
+2025-12-25 10:42:22,963 - INFO - 127.0.0.1 - - [25/Dec/2025 10:42:22] "[32mPOST /verify-otp HTTP/1.1[0m" 302 -
+2025-12-25 10:42:22,972 - INFO - 127.0.0.1 - - [25/Dec/2025 10:42:22] "GET /upload HTTP/1.1" 200 -
+2025-12-25 10:42:25,446 - INFO - 127.0.0.1 - - [25/Dec/2025 10:42:25] "GET /files HTTP/1.1" 200 -
+2025-12-25 10:42:32,708 - INFO - 127.0.0.1 - - [25/Dec/2025 10:42:32] "GET /upload HTTP/1.1" 200 -
